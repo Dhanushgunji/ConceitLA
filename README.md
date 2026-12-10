@@ -5,9 +5,9 @@
   </picture>
 </h1>
 
-[![Download for Windows](https://img.shields.io/github/v/release/Dhanushgunji/ConceitLA?label=Download%20for%20Windows&logo=windows&logoColor=white&color=0a0a0a)](https://github.com/Dhanushgunji/ConceitLA/releases/latest) [![Local first](https://img.shields.io/badge/data-stays%20on%20your%20device-0a0a0a)](#your-data)
+[![Download for Windows](https://img.shields.io/github/v/release/Dhanushgunji/ConceitLA?label=Download%20for%20Windows&logo=windows&logoColor=white&color=0a0a0a)](https://github.com/Dhanushgunji/ConceitLA/releases/latest) [![Android](https://img.shields.io/badge/Android-APK-0a0a0a?logo=android&logoColor=white)](https://github.com/Dhanushgunji/ConceitLA/releases/latest/download/ConceitLA.apk) [![iPhone](https://img.shields.io/badge/iPhone-Home%20Screen%20app-0a0a0a?logo=apple&logoColor=white)](#iphone)
 
-## [Download](https://github.com/Dhanushgunji/ConceitLA/releases/latest) | [What's inside](#whats-inside) | [Your data](#your-data)
+## [Download](https://github.com/Dhanushgunji/ConceitLA/releases/latest) | [Install](#install) | [What's inside](#whats-inside) | [Your data](#your-data)
 
 ConceitLA is a personal study workspace from CodeLA. Pages, roadmaps, exam deadlines, a focus timer, habits and reminders. They all feed one Today view that tells you what to do next.
 
@@ -15,16 +15,38 @@ ConceitLA is a personal study workspace from CodeLA. Pages, roadmaps, exam deadl
 
 | | Best for | Get it |
 |-|-|-|
-| **Windows app** | Daily use, reminders even when the window is closed | [Download the installer](https://github.com/Dhanushgunji/ConceitLA/releases/latest) |
+| **Windows app** | Daily use on a PC, reminders even when the window is closed | [Download the installer](https://github.com/Dhanushgunji/ConceitLA/releases/latest/download/ConceitLA-Setup-0.3.0.exe) |
+| **Android app** | Your phone, with real notifications for reminders and habits | [Download the APK](https://github.com/Dhanushgunji/ConceitLA/releases/latest/download/ConceitLA.apk) |
+| **iPhone and iPad** | Your phone, from the Home Screen like a normal app | [Open conceitla.codela.in](https://conceitla.codela.in) in Safari |
+
+Sign in with Google or GitHub, and the same notes, roadmaps and habits are on all of them.
 
 ## Install
 
-1. Download `ConceitLA-Setup-<version>.exe` from the [latest release](https://github.com/Dhanushgunji/ConceitLA/releases/latest).
+### Windows
+
+1. Download `ConceitLA-Setup-0.3.0.exe` from the [latest release](https://github.com/Dhanushgunji/ConceitLA/releases/latest).
 2. Run it. ConceitLA opens and adds itself to the Start menu and desktop.
 
 Windows may say "Windows protected your PC" because the app isn't signed yet. Click **More info**, then **Run anyway**.
 
-### Key capabilities
+### Android
+
+1. On your phone, download [`ConceitLA.apk`](https://github.com/Dhanushgunji/ConceitLA/releases/latest/download/ConceitLA.apk).
+2. Open it. Android asks to allow installs from your browser or Files app: turn on **Allow from this source**, go back and tap **Install**.
+3. Open ConceitLA and allow notifications so reminders and habit nudges reach you.
+
+The APK isn't from the Play Store yet, so Android may warn you about it. That's expected.
+
+### iPhone
+
+1. Open [conceitla.codela.in](https://conceitla.codela.in) in **Safari**.
+2. Tap the **Share** button, then **Add to Home Screen**.
+3. Leave **Open as Web App** on and tap **Add**.
+4. Open ConceitLA from your Home Screen and sign in there. It keeps its own data, separate from Safari.
+
+### Windows app extras
+
 
 **Its own title bar.** Logo, search and window buttons in one bar. Drag to move, double click to maximise.
 
@@ -52,7 +74,9 @@ Windows may say "Windows protected your PC" because the app isn't signed yet. Cl
 
 ## Your data
 
-Everything stays on your device. No account, no server, nothing sent anywhere. Use **Settings → Export backup** to keep a copy, and **Import backup** to restore it.
+Everything is saved on your device first, so the app works offline. When you sign in, a copy is kept with Supabase so your devices stay in sync. No ads, no tracking, and your data is never sold. You can delete your account and everything synced to it from **Settings → Sync**. Read the [privacy page](https://conceitla.codela.in/privacy).
+
+Use **Settings → Export backup** to keep your own copy, and **Import backup** to restore it.
 
 ## License
 
