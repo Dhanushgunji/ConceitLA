@@ -36,7 +36,7 @@ Windows may say "Windows protected your PC" because the app isn't signed yet. Cl
 
 **Today.** Today's plan, what needs your attention, upcoming deadlines and this week's study time, on one page.
 
-**Search or add.** Press `Ctrl K` anywhere. Jump to a page, log a habit, or type "pay fees tomorrow 6pm" to add a reminder.
+**Search or add.** Press `Ctrl + K` anywhere (`⌘ + K` on a Mac). Jump to a page, log a habit, or type "pay fees tomorrow 6pm" to add a reminder.
 
 **Pages.** Notes, meeting minutes and ideas, nested as deep as you like.
 
